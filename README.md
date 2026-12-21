@@ -1,3 +1,11 @@
+# Space Haven Save Editor (update 1.0.4)
+
+An updated version of [nuttycream/SH-Save-Editor](https://github.com/nuttycream/SH-Save-Editor)
+compatible with Space Haven 1.0.4. The MIT license is retained.
+
+Changes: Research and item ID tables updated, fixes for research data storage,
+targets .NET 8.
+
 # <img src="https://github.com/nuttycream/SH-Save-Editor/blob/master/SpaceHaven%20Save%20Editor/Assets/icon.ico" width="25" height="25"/> Space Haven Save Editor 1.0.4
 
 Edit your [SpaceHaven](https://bugbyte.fi/spacehaven/) game save! Based on [Steam Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2120100221)
